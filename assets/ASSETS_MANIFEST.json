@@ -1,0 +1,58 @@
+{
+  "archetype": "endless-faller",
+  "selection": {
+    "sprites/character": {
+      "pack": "free-bloody-alchemist-chibi-character-sprites",
+      "source": "craftpix",
+      "path": "characters/fantasy/free-bloody-alchemist-chibi-character-sprites",
+      "type": "character",
+      "theme": [
+        "fantasy",
+        "horror"
+      ],
+      "png_count": 0
+    },
+    "sprites/ui": {
+      "pack": "craftpix-mobile-game-ui",
+      "source": "craftpix",
+      "path": "ui/generic/craftpix-mobile-game-ui",
+      "type": "ui",
+      "theme": [
+        "varied"
+      ],
+      "png_count": 92
+    },
+    "backgrounds/menu": {
+      "pack": "free-desert-scrolling-2d-game-backgrounds",
+      "source": "craftpix",
+      "path": "tilesets/side/desert/free-desert-scrolling-2d-game-backgrounds",
+      "type": "background",
+      "theme": [
+        "desert",
+        "nature"
+      ],
+      "png_count": 6
+    },
+    "backgrounds/game": {
+      "pack": "free-sky-with-clouds-background-pixel-art-set",
+      "source": "craftpix",
+      "path": "tilesets/side/generic/free-sky-with-clouds-background-pixel-art-set",
+      "type": "background",
+      "theme": [
+        "nature"
+      ],
+      "png_count": 6
+    }
+  },
+  "buttons": {
+    "color": "Blue",
+    "files": [
+      "button_rectangle_depth_gradient.png",
+      "button_rectangle_depth_flat.png",
+      "button_round_depth_gradient.png",
+      "button_round_depth_flat.png",
+      "star.png",
+      "star_outline.png"
+    ]
+  }
+}

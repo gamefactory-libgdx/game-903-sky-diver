@@ -1,0 +1,18 @@
+{
+  "generated": [
+    "icon_512.png",
+    "ui/screen_mainmenu.png",
+    "ui/screen_zoneinfo.png",
+    "ui/screen_cloudzone.png",
+    "ui/screen_stormzone.png",
+    "ui/screen_underground.png",
+    "ui/screen_gameover.png",
+    "ui/screen_leaderboard.png",
+    "ui/screen_powerup.png",
+    "ui/screen_settings.png",
+    "ui/screen_tutorial.png",
+    "feature_banner.png"
+  ],
+  "failed": [],
+  "total_tokens": 27550
+}
