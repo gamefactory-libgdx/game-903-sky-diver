@@ -1,0 +1,33 @@
+{
+  "title": "Sky Diver",
+  "orientation": "portrait",
+  "genre": "endless-faller",
+  "mechanic": "tilt",
+  "description": "Character falls downward endlessly. Tilt to steer through gaps in platforms. Collect power-ups: parachute (slow fall), magnet (pulls coins), shield. Three atmosphere layers: Clouds, Storm, Underground.",
+  "screens": [
+    "MainMenuScreen",
+    "ZoneInfoScreen",
+    "CloudZoneScreen",
+    "StormZoneScreen",
+    "UndergroundScreen",
+    "GameOverScreen",
+    "LeaderboardScreen",
+    "PowerUpScreen",
+    "SettingsScreen",
+    "TutorialScreen"
+  ],
+  "slug": "sky-diver",
+  "archetype": "endless-faller",
+  "buttonStyle": "rounded",
+  "font1": "Iomanoid.otf",
+  "font2": "Stormfaze.otf",
+  "colors": {
+    "primary": "#90CAF9",
+    "accent": "#F48FB1",
+    "bg": "#1A237E",
+    "text": "#FFFFFF"
+  },
+  "gameId": "game-903-sky-diver",
+  "gamePath": "/home/kaliuzhnyi/asocity/projects/game-903-sky-diver",
+  "packageName": "com.skydiver000903.app1561"
+}
